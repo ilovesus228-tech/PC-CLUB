@@ -50,7 +50,7 @@
     ctx.setTransform(ratio,0,0,ratio,0,0);
     ctx.clearRect(0,0,width,height);ctx.globalCompositeOperation='source-over';
     ctx.drawImage(mask,0,0,width,height);
-    ctx.globalCompositeOperation='source-in';ctx.fillStyle='#caff46';ctx.fillRect(0,0,width,height);
+    ctx.globalCompositeOperation='source-in';ctx.fillStyle='#d2ff43';ctx.fillRect(0,0,width,height);
     const media=video.readyState>=2&&!video.error?video:poster;
     const sw=media.videoWidth||media.naturalWidth,sh=media.videoHeight||media.naturalHeight;
     if(sw&&sh){
@@ -59,8 +59,8 @@
       const x=(width-sw*scale)/2,y=(height-sh*scale)/2;
       try{
         ctx.drawImage(media,x,y,sw*scale,sh*scale);
-        ctx.fillStyle='rgba(202,255,70,.50)';ctx.fillRect(0,0,width,height);
-      }catch{ctx.fillStyle='#caff46';ctx.fillRect(0,0,width,height);}
+        ctx.fillStyle='rgba(210,255,67,.50)';ctx.fillRect(0,0,width,height);
+      }catch{ctx.fillStyle='#d2ff43';ctx.fillRect(0,0,width,height);}
     }
     ctx.globalCompositeOperation='source-over';
     stage.classList.add('ready');
