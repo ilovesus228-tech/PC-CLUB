@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10130f">
+<title>STATION 24 — Компьютерный клуб</title>
+<meta name="description" content="Station 24 — компьютерный клуб. Играй один или вместе с друзьями.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="robots" content="noindex,nofollow"><meta property="og:title" content="STATION 24 — компьютерный клуб"><meta property="og:description" content="Компьютерный клуб Station 24: игровые зоны, тарифы, бронирование."><meta property="og:type" content="website"><meta property="og:image" content="assets/club-concept.jpg">
+<script src="particles.js" defer></script>
+<script src="club-motion.js" defer></script>
+<script src="site.js" defer></script>
+<script src="panels.js" defer></script>
+<script src="pricing.js" defer></script>
+<script src="demo.js" defer></script>
+<script src="smooth-scroll.js" defer></script></head>
+<body>
+<header class="site-header shell">
+      <a class="brand" href="#home" aria-label="Station 24, на главную"><i class="brand-mark" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>STATION<span class="brand-num">24</span></span></a>
+      <nav id="primary-nav" class="site-nav" aria-label="Навигация">
+        <a href="#club" aria-label="О клубе"><span class="nav-full">О клубе</span><span class="nav-short" aria-hidden="true">Клуб</span></a><a href="#prices">Тарифы</a><a href="#offers">Акции</a><a href="#contacts">Контакты</a>
+      </nav>
+      <button class="header-book demo-primary" type="button" data-book>Бронь</button>
+    </header>
+<main id="home">
+  <section class="asdg-hero" aria-labelledby="asdg-title">
+    <div class="hero-nav-space" aria-hidden="true"></div>
+    <div class="hero-center">
+      <p class="hero-kicker">Компьютерный клуб</p>
+      <div class="wordmark-space">
+        <div class="asdg-wordmark" id="asdg-wordmark" tabindex="0" role="button" aria-label="STATION 24. Нажмите, чтобы рассыпать надпись">
+          <h1 class="asdg-wordmark__fallback" id="asdg-title">STATION 24</h1>
+          <canvas class="asdg-wordmark__canvas" aria-hidden="true"></canvas>
+        </div>
+      </div>
+      <div class="hero-bottom" aria-hidden="true"></div>
+    </div>
+  </section>
+  <section class="club-motion" id="experience" aria-label="Station 24 — Играй на своём уровне">
+    <div class="club-stage">
+      <div class="club-fallback" aria-hidden="true">STATION 24</div>
+      <canvas aria-hidden="true"></canvas>
+    </div>
+    <video class="club-video" muted loop playsinline preload="none" aria-hidden="true" data-src="https://videos.pexels.com/video-files/7914775/7914775-hd_1920_1080_30fps.mp4"></video>
+</section>
+  <section class="section about-section" id="club" aria-labelledby="club-title">
+    <div class="shell about">
+      <div class="about-copy" data-reveal>
+        <h2 id="club-title">Больше,<br> чем просто<br> игра<span class="accent">.</span></h2>
+        <p class="lead">От вечерней катки до долгой игровой сессии — пространство для тех, кто любит игры и живое общение.</p>
+        <p class="muted">Собирай команду, встречайся с друзьями или приходи играть в своём темпе.</p>
+        <div class="about-actions"><a class="text-link" href="#prices">Выбрать тариф</a><button type="button" class="demo-primary" data-book>Забронировать</button></div>
+      </div>
+      <figure class="club-figure" data-reveal>
+        <div class="club-image"><img src="assets/club-concept.jpg" width="1672" height="941" alt="Игровой зал с рядами компьютеров и зелёной подсветкой" loading="lazy" decoding="async"></div>
+        
+      </figure>
+    </div>
+  </section>
+  <div class="club-ticker" role="group" aria-label="Station 24 — киберспорт, командная игра, CS2, Valorant, Dota 2">
+    <div class="club-ticker-track" aria-hidden="true">
+      <div class="club-ticker-group">
+        <span class="ticker-solid">STATION 24</span><i class="ticker-separator"></i>
+        <span>КИБЕРСПОРТ</span><i class="ticker-separator"></i>
+        <span class="ticker-outline">CS2 / VALORANT / DOTA 2</span><i class="ticker-separator"></i>
+        <span>ИГРАЙ ВМЕСТЕ</span><i class="ticker-separator"></i>
+      </div>
+      <div class="club-ticker-group">
+        <span class="ticker-solid">STATION 24</span><i class="ticker-separator"></i>
+        <span>КИБЕРСПОРТ</span><i class="ticker-separator"></i>
+        <span class="ticker-outline">CS2 / VALORANT / DOTA 2</span><i class="ticker-separator"></i>
+        <span>ИГРАЙ ВМЕСТЕ</span><i class="ticker-separator"></i>
+      </div>
+    </div>
+  </div>
+  <section class="section pricing price-catalog" id="prices" aria-labelledby="prices-title">
+    <div class="shell">
+      <div class="section-heading price-heading" data-reveal>
+        <h2 id="prices-title">Тарифы<span class="accent">.</span></h2>
+        
+      </div>
+      <div class="session-bar" data-reveal>
+        <span class="session-label">Длительность</span>
+        <div class="duration-control" role="group" aria-label="Длительность игровой сессии">
+          <button type="button" aria-pressed="true" data-duration="0">1 час</button>
+          <button type="button" aria-pressed="false" data-duration="1">3 часа</button>
+          <button type="button" aria-pressed="false" data-duration="2">5 часов</button>
+          <button type="button" aria-pressed="false" data-duration="3">Ночь <small>22:00–08:00</small></button>
+        </div>
+      </div>
+      <div class="zone-grid">
+        <article class="zone-card zone-standard" data-rates="250,650,1000,1100" data-reveal>
+          <div class="zone-visual"><div class="zone-photo" aria-hidden="true"></div></div>
+          <div class="zone-info"><h3>Стандарт</h3><dl class="zone-spec"><div><dt>Видеокарта</dt><dd>RTX 5060 · 8 GB</dd></div><div><dt>Процессор</dt><dd>Intel i5-13400F</dd></div><div><dt>Память</dt><dd>16 GB DDR5</dd></div></dl><button class="zone-details" type="button" data-spec="standard-spec" aria-haspopup="dialog">Характеристики</button>
+            <div class="zone-rate"><strong class="zone-amount">250 ₽</strong><span class="zone-period">за 1 час</span></div><button type="button" class="zone-book" data-book>Забронировать</button>
+          </div>
+        </article>
+        <article class="zone-card zone-comfort" data-rates="350,950,1500,1600" data-reveal>
+          <div class="zone-visual"><div class="zone-photo" aria-hidden="true"></div></div>
+          <div class="zone-info"><h3>Комфорт</h3><dl class="zone-spec"><div><dt>Видеокарта</dt><dd>RTX 5070 · 12 GB</dd></div><div><dt>Процессор</dt><dd>Intel i5-14600KF</dd></div><div><dt>Память</dt><dd>32 GB DDR5</dd></div></dl><button class="zone-details" type="button" data-spec="comfort-spec" aria-haspopup="dialog">Характеристики</button>
+            <div class="zone-rate"><strong class="zone-amount">350 ₽</strong><span class="zone-period">за 1 час</span></div><button type="button" class="zone-book" data-book>Забронировать</button>
+          </div>
+        </article>
+        <article class="zone-card zone-pro" data-rates="500,1350,2100,2300" data-reveal>
+          <div class="zone-visual"><div class="zone-photo" aria-hidden="true"></div></div>
+          <div class="zone-info"><h3>PRO-зона</h3><dl class="zone-spec"><div><dt>Видеокарта</dt><dd>RTX 5070 Ti · 16 GB</dd></div><div><dt>Процессор</dt><dd><span class="processor-option">Ryzen 7 9700X</span><span class="processor-option">/ i7-14700F</span></dd></div><div><dt>Память</dt><dd>32 GB DDR5</dd></div></dl><button class="zone-details" type="button" data-spec="pro-spec" aria-haspopup="dialog">Характеристики</button>
+            <div class="zone-rate"><strong class="zone-amount">500 ₽</strong><span class="zone-period">за 1 час</span></div><button type="button" class="zone-book" data-book>Забронировать</button>
+          </div>
+        </article>
+        <article class="zone-card zone-vip" data-rates="700,1900,3000,3200" data-reveal>
+          <div class="zone-visual"><div class="zone-photo" aria-hidden="true"></div></div>
+          <div class="zone-info"><h3>VIP-комната</h3><dl class="zone-spec"><div><dt>Видеокарта</dt><dd>RTX 5070 Ti · 16 GB</dd></div><div><dt>Процессор</dt><dd><span class="processor-option">Ryzen 7 9700X</span><span class="processor-option">/ i7-14700F</span></dd></div><div><dt>Память</dt><dd>32 GB DDR5</dd></div></dl><button class="zone-details" type="button" data-spec="vip-spec" aria-haspopup="dialog">Характеристики</button>
+            <div class="zone-rate"><strong class="zone-amount">700 ₽</strong><span class="zone-period">за 1 час / место</span></div><button type="button" class="zone-book" data-book>Забронировать</button>
+          </div>
+        </article>
+        <article class="zone-card zone-console" data-rates="350,900,1400,1500" data-reveal>
+          <div class="zone-visual"><div class="zone-photo" aria-hidden="true"></div></div>
+          <div class="zone-info"><h3>PS5</h3><dl class="zone-spec"><div><dt>Консоль</dt><dd>PlayStation 5</dd></div></dl><button class="zone-details" type="button" data-spec="ps-spec" aria-haspopup="dialog">Характеристики</button>
+            <div class="zone-rate"><strong class="zone-amount">350 ₽</strong><span class="zone-period">за 1 час</span></div><button type="button" class="zone-book" data-book>Забронировать</button>
+          </div>
+        </article>
+      </div>
+      <dialog class="spec-dialog" id="standard-spec" aria-labelledby="standard-spec-title">
+        <div class="spec-dialog-head"><div><h3 id="standard-spec-title">Стандарт<span class="accent">.</span></h3><p>Для повседневных игр и киберспорта</p></div><button type="button" class="spec-close" aria-label="Закрыть характеристики" autofocus>×</button></div>
+        <div class="spec-performance"><strong>240+ <small>FPS</small></strong><div><span>1080p</span><p>CS2 / Valorant / Dota 2</p></div></div>
+        <dl class="spec-list"><div><dt>Видеокарта</dt><dd>RTX 5060 8 GB</dd></div><div><dt>Процессор</dt><dd>Intel i5-13400F</dd></div><div><dt>Оперативная память</dt><dd>16 GB DDR5</dd></div><div><dt>Монитор</dt><dd>24″ · 240 Гц</dd></div><div><dt>Периферия</dt><dd>Механическая клавиатура, игровая мышь и наушники</dd></div></dl>
+        <p class="spec-note">FPS — ориентир по предоставленным характеристикам; зависит от игры и настроек.</p>
+      </dialog>
+      <dialog class="spec-dialog" id="comfort-spec" aria-labelledby="comfort-spec-title">
+        <div class="spec-dialog-head"><div><h3 id="comfort-spec-title">Комфорт<span class="accent">.</span></h3><p>Для соревновательных тренировок</p></div><button type="button" class="spec-close" aria-label="Закрыть характеристики" autofocus>×</button></div>
+        <div class="spec-performance"><strong>360+ <small>FPS</small></strong><div><span>1080p</span><p>CS2 / Valorant</p></div></div>
+        <dl class="spec-list"><div><dt>Видеокарта</dt><dd>RTX 5070 12 GB</dd></div><div><dt>Процессор</dt><dd>Intel i5-14600KF</dd></div><div><dt>Оперативная память</dt><dd>32 GB DDR5</dd></div><div><dt>Монитор</dt><dd>24,5″ · 360 Гц</dd></div><div><dt>Периферия</dt><dd>Механическая клавиатура, игровая мышь и наушники</dd></div></dl>
+        <p class="spec-note">FPS — ориентир по предоставленным характеристикам; зависит от игры и настроек.</p>
+      </dialog>
+      <dialog class="spec-dialog" id="pro-spec" aria-labelledby="pro-spec-title">
+        <div class="spec-dialog-head"><div><h3 id="pro-spec-title">PRO-зона<span class="accent">.</span></h3><p>Для AAA-игр и топового игрового опыта</p></div><button type="button" class="spec-close" aria-label="Закрыть характеристики" autofocus>×</button></div>
+        <div class="spec-performance"><strong>90+ <small>FPS</small></strong><div><span>2K · высокие настройки</span><p>Cyberpunk 2077 / AAA-игры</p></div></div>
+        <dl class="spec-list"><div><dt>Видеокарта</dt><dd>RTX 5070 Ti 16 GB</dd></div><div><dt>Процессор</dt><dd>AMD Ryzen 7 9700X / Intel i7-14700F</dd></div><div><dt>Оперативная память</dt><dd>32 GB DDR5</dd></div><div><dt>Монитор</dt><dd>27″ · 2K · 360 Гц OLED</dd></div><div><dt>Периферия</dt><dd>Механическая клавиатура, игровая мышь и наушники</dd></div></dl>
+        <p class="spec-note">FPS — ориентир по предоставленным характеристикам; зависит от игры и настроек.</p>
+      </dialog>
+      <dialog class="spec-dialog" id="vip-spec" aria-labelledby="vip-spec-title">
+        <div class="spec-dialog-head"><div><h3 id="vip-spec-title">VIP-комната<span class="accent">.</span></h3><p>До 4 человек · звукоизоляция</p></div><button type="button" class="spec-close" aria-label="Закрыть характеристики" autofocus>×</button></div>
+        <div class="spec-performance"><strong>90+ <small>FPS</small></strong><div><span>2K · высокие настройки</span><p>Cyberpunk 2077 / AAA-игры</p></div></div>
+        <dl class="spec-list"><div><dt>Видеокарта</dt><dd>RTX 5070 Ti 16 GB</dd></div><div><dt>Процессор</dt><dd>AMD Ryzen 7 9700X / Intel i7-14700F</dd></div><div><dt>Оперативная память</dt><dd>32 GB DDR5</dd></div><div><dt>Монитор</dt><dd>27″ · 2K · 360 Гц OLED</dd></div><div><dt>Периферия</dt><dd>Механическая клавиатура, игровая мышь и наушники</dd></div></dl>
+        <p class="spec-note">FPS — ориентир по предоставленным характеристикам; зависит от игры и настроек.</p>
+      </dialog>
+      <dialog class="spec-dialog" id="ps-spec" aria-labelledby="ps-spec-title">
+        <div class="spec-dialog-head"><div><h3 id="ps-spec-title">PS5<span class="accent">.</span></h3><p>Консольная зона</p></div><button type="button" class="spec-close" aria-label="Закрыть характеристики" autofocus>×</button></div>
+        <dl class="spec-list"><div><dt>Консоль</dt><dd>PlayStation 5</dd></div><div><dt>Экран</dt><dd>4K OLED</dd></div></dl>
+      </dialog>
+      <span class="sr-only" id="rate-status" role="status" aria-live="polite"></span>
+
+      <section class="price-subsection" id="passes" aria-labelledby="passes-title">
+        <div class="sub-heading" data-reveal><h3 id="passes-title">Больше времени<span class="accent">.</span></h3></div>
+        <div class="pass-layout" data-reveal>
+          <div class="passes-list">
+            <div class="pass-row"><div><h4>10 часов</h4><p>Стандарт</p></div><div class="pass-saving">≈20%</div><strong>2 000 ₽</strong></div>
+            <div class="pass-row"><div><h4>10 часов</h4><p>Комфорт</p></div><div class="pass-saving">≈20%</div><strong>2 800 ₽</strong></div>
+            <div class="pass-row"><div><h4>10 часов</h4><p>PRO</p></div><div class="pass-saving">≈20%</div><strong>4 000 ₽</strong></div>
+            <div class="pass-row"><div><h4>50 часов</h4><p>Комфорт</p></div><div class="pass-saving">≈26%</div><strong>13 000 ₽</strong></div>
+            <div class="pass-row"><div><h4>Дневной безлимит</h4><p>Будни, 10:00–18:00</p></div><strong>800 ₽</strong></div>
+            <div class="pass-row"><div><h4>Месячный абонемент</h4><p>2 часа в день, комфорт</p></div><strong>7 500 ₽</strong></div>
+          </div>
+          <article class="membership">
+            <div class="membership-head"><span>Клубная карта</span><span class="membership-emblem" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+            <h4>СВОИ<span>.</span></h4>
+            <div class="membership-bonus"><strong>+15%</strong><span>бонус на баланс</span></div>
+            <div class="membership-deposit"><span>Депозит</span><strong>10 000 ₽</strong></div>
+          </article>
+        </div>
+      </section>
+      <section class="price-subsection" id="offers" aria-labelledby="offers-title">
+        <div class="sub-heading" data-reveal><h3 id="offers-title">Играй выгоднее<span class="accent">.</span></h3></div>
+        <div class="offers-grid">
+          <article class="offer-card" data-reveal><strong>−25%</strong><h4>Счастливые часы</h4><p>Стандарт и комфорт, будни 10:00–15:00</p></article>
+          <article class="offer-card" data-reveal><strong>3 ч</strong><h4>День рождения</h4><p>Три часа в подарок и снэк</p></article>
+          <article class="offer-card" data-reveal><strong>−15%</strong><h4>Студентам</h4><p>По будням до 17:00</p></article>
+          <article class="offer-card" data-reveal><strong>−10%</strong><h4>Группа 5+ человек</h4><p>Скидка каждому участнику</p></article>
+          <article class="offer-card" data-reveal><strong>5+1</strong><h4>Ночной пакет</h4><p>Шестой час в подарок</p></article>
+          <article class="offer-card" data-reveal><strong>500 ₽</strong><h4>Турнирная среда</h4><p>Вход 500 ₽, призовой фонд от клуба</p></article>
+        </div>
+      </section>
+      <section class="price-subsection" id="extras" aria-labelledby="extras-title">
+        <div class="sub-heading" data-reveal><h3 id="extras-title">Дополнительно<span class="accent">.</span></h3></div>
+        <div class="extras-grid" data-reveal>
+          <div class="extras-group"><h4>Напитки и снэки</h4>
+            <dl><div><dt>Кофе <small>Эспрессо / американо / капучино</small></dt><dd>150–250 ₽</dd></div>
+            <div><dt>Энергетик / кола / сок</dt><dd>150–200 ₽</dd></div>
+            <div><dt>Снэк <small>Чипсы, батончик, печенье</small></dt><dd>100–150 ₽</dd></div>
+            <div><dt>Комбо <small>Напиток + снэк</small></dt><dd>300 ₽</dd></div></dl>
+          </div>
+          <div class="extras-group"><h4>Аренда и турниры</h4>
+            <dl><div><dt>Аренда VIP-комнаты <small>На компанию до 4 человек</small></dt><dd>2 500 ₽/час</dd></div>
+            <div><dt>Аренда PRO-зоны <small>Под турнир, 2 часа, 10 мест</small></dt><dd>8 000 ₽</dd></div>
+            <div><dt>Турнирный взнос <small>CS2 / Dota 2 / Valorant</small></dt><dd>500 ₽</dd></div></dl>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section class="section club-gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="shell">
+      <div class="section-heading" data-reveal><h2 id="gallery-title">Внутри клуба<span class="accent">.</span></h2></div>
+      <div class="gallery-main" data-reveal>
+        <div class="gallery-frame"><div id="gallery-image" class="gallery-art" role="img" aria-label="Общий игровой зал"></div><div class="gallery-overlay"><div><span class="gallery-count" id="gallery-count">01 / 06</span><h3 id="gallery-caption">Общий игровой зал</h3></div><div class="gallery-controls"><button type="button" id="gallery-prev" aria-label="Предыдущий кадр">Назад</button><button type="button" id="gallery-next" aria-label="Следующий кадр">Далее</button></div></div></div>
+        <div class="gallery-thumbs" id="gallery-thumbs" role="group" aria-label="Выбор изображения">
+          <button type="button" data-gallery="0" aria-pressed="true" aria-label="Общий игровой зал"><span></span></button>
+          <button type="button" data-gallery="1" aria-pressed="false" aria-label="Игровая периферия"><span></span></button>
+          <button type="button" data-gallery="2" aria-pressed="false" aria-label="VIP-комната"><span></span></button>
+          <button type="button" data-gallery="3" aria-pressed="false" aria-label="Консольная зона"><span></span></button>
+          <button type="button" data-gallery="4" aria-pressed="false" aria-label="Ресепшен"><span></span></button>
+          <button type="button" data-gallery="5" aria-pressed="false" aria-label="Командная зона"><span></span></button>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+  <section class="section review-section" id="reviews" aria-labelledby="reviews-title">
+    <div class="shell">
+      <div class="section-heading" data-reveal><h2 id="reviews-title">Голоса игроков<span class="accent">.</span></h2></div>
+      <div class="reviews-grid">
+        <article class="review-card" data-reveal><div class="review-top"><span class="review-avatar">А</span><div><h3>Алексей</h3><span>Standard</span></div></div><div class="review-stars" aria-label="Оценка: 5 из 5">★★★★★</div><blockquote>«Собрались с друзьями на вечернюю катку. Удобно выбрать тариф заранее, а места выглядят очень атмосферно».</blockquote></article>
+        <article class="review-card" data-reveal><div class="review-top"><span class="review-avatar">М</span><div><h3>Мария</h3><span>PS5</span></div></div><div class="review-stars" aria-label="Оценка: 5 из 5">★★★★★</div><blockquote>«Отличная идея для совместного вечера: отдельная консольная зона и возможность выбрать время».</blockquote></article>
+        <article class="review-card" data-reveal><div class="review-top"><span class="review-avatar">Д</span><div><h3>Дмитрий</h3><span>PRO</span></div></div><div class="review-stars" aria-label="Оценка: 5 из 5">★★★★★</div><blockquote>«Понравилось, что все характеристики оборудования и цены видны до посещения».</blockquote></article>
+      </div>
+      <div class="review-actions"><button type="button" class="demo-outline" data-preview="reviews">Все отзывы</button><button type="button" class="demo-outline" data-preview="write-review">Оставить отзыв</button></div>
+    </div>
+  </section>
+  <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+    <div class="shell faq-layout">
+      <div class="faq-intro" data-reveal><h2 id="faq-title">Есть вопрос<span class="accent">?</span></h2><button class="demo-outline" type="button" data-book>Связаться с администратором</button></div>
+      <div class="faq-list" data-reveal>
+        <details><summary>Нужно ли заранее бронировать место?<span></span></summary><p>Рекомендуем выбирать зону и время заранее.</p></details>
+        <details><summary>Можно ли прийти компанией?<span></span></summary><p>Да, для компании предусмотрены групповые сессии и VIP-комната до четырёх человек. Наличие мест уточняйте у администратора.</p></details>
+        <details><summary>Как действует ночной тариф?<span></span></summary><p>С 22:00 до 08:00. Условия допуска несовершеннолетних определяются правилами клуба и законодательством региона.</p></details>
+        <details><summary>Можно ли использовать свои устройства?<span></span></summary><p>Подключение своей мыши, клавиатуры или наушников можно согласовать с администратором.</p></details>
+        <details><summary>Что делать, если опаздываю или отменяю визит?<span></span></summary><p>Свяжитесь с администратором. Порядок переноса и возврата должен быть согласован до оплаты.</p></details>
+        <details><summary>Как действуют абонементы и скидки?<span></span></summary><p>Срок действия, сочетание акций и условия бонусов нужно уточнить при бронировании. Предложения доступны в разделе тарифов.</p></details>
+        <details><summary>Можно ли прийти со своей едой?<span></span></summary><p>Условия посещения со своей едой и напитками уточняйте у администратора. В клубе предусмотрено меню бара.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="section contacts demo-contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="shell">
+      <div class="section-heading" data-reveal><h2 id="contacts-title">До встречи<br>в Station 24<span>.</span></h2></div>
+      <div class="contact-grid" data-reveal>
+        <div class="contact-data">
+          <div class="contact-item"><span>Адрес</span><strong>г. [Город], ул. [Название], 24</strong></div>
+          <div class="contact-item"><span>Телефон</span><strong><button type="button" data-book data-admin-phone>+7 (000) 000-00-00</button></strong></div>
+          <div class="contact-item"><span>Режим работы</span><strong>Ежедневно, круглосуточно</strong></div>
+          <div class="contact-item"><span>Электронная почта</span><strong><button type="button" data-preview="email">hello@station24.example</button></strong></div>
+          <div class="social-row" aria-label="Социальные сети"><button type="button" data-preview="vk">ВКонтакте</button><button type="button" data-preview="telegram">Telegram</button><button type="button" data-preview="max">MAX</button></div>
+          <div class="contact-actions"><button class="demo-primary dark-button" type="button" data-book>Забронировать место</button><button class="demo-outline contact-route" type="button" data-preview="route">Построить маршрут</button></div>
+        </div>
+        <div class="demo-map" role="img" aria-label="Схема расположения клуба">
+          <div class="map-water"></div><div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div><div class="map-road road-d"></div><div class="map-road road-e"></div>
+          <span class="map-label map-label-a">ул. [Название]</span><span class="map-label map-label-b">[Остановка]</span><div class="map-marker"><i></i><strong>STATION<span>24</span></strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer demo-footer"><div class="shell">
+    <div class="footer-columns">
+      <div><a class="brand" href="#home" aria-label="Station 24, на главную"><i class="brand-mark" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>STATION<span class="brand-num">24</span></span></a><p>Компьютерный клуб</p></div>
+      
+      <div><h3>Документы</h3><a href="legal.html#details">Реквизиты</a><a href="legal.html#privacy">Политика конфиденциальности</a><a href="legal.html#consent">Согласие на обработку данных</a><a href="legal.html#rules">Правила посещения</a><a href="legal.html#offer">Условия бронирования и оплаты</a><a href="legal.html#cookies">Cookie и аналитика</a><a href="legal.html#promotions">Условия акций и турниров</a></div>
+    </div>
+    <div class="footer-bottom"><span>© Station 24</span><span>ИНН: [заполнить] · ОГРН/ОГРНИП: [заполнить]</span><a href="#home">Наверх</a></div>
+  </div></footer>
+
+</main>
+<button type="button" class="mobile-book demo-primary" data-book>Забронировать место</button>
+<dialog class="spec-dialog booking-dialog call-dialog" id="booking-dialog" aria-labelledby="booking-title">
+  <div class="spec-dialog-head"><div><h3 id="booking-title">Бронирование<span class="accent">.</span></h3><p>Позвоните администратору, чтобы выбрать свободное место и время.</p></div><button type="button" class="spec-close demo-close" aria-label="Закрыть" autofocus>×</button></div>
+  <div class="call-contact">
+    <span>Телефон администратора</span>
+    <strong data-admin-phone>+7 (000) 000-00-00</strong>
+    <small>Ежедневно, круглосуточно</small>
+  </div>
+  <button class="demo-primary" type="button" id="call-admin">Позвонить</button>
+  <p class="call-status" id="call-status" role="status" hidden></p>
+</dialog>
+<dialog class="spec-dialog preview-dialog" id="preview-dialog" aria-labelledby="preview-title">
+  <div class="spec-dialog-head"><div><h3 id="preview-title">Информация<span class="accent">.</span></h3><p id="preview-message"></p></div><button type="button" class="spec-close demo-close" aria-label="Закрыть" autofocus>×</button></div>
+  <button type="button" class="demo-primary demo-close">Понятно</button>
+</dialog>
+
+</body>
+</html>
+
